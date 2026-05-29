@@ -1,3 +1,9 @@
+<p align="center">
+  <a href="https://pythonbeginner.help">
+    <img src="https://pythonbeginner.help/brand/logo-horizontal.png" alt="Python Beginner Help" width="440">
+  </a>
+</p>
+
 # Awesome Python for Beginners [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 > A curated list of the best free resources for learning Python from scratch — guides, references, common-error fixes, and hands-on practice.
